@@ -7,7 +7,7 @@ def build_model():
     return Pipeline([
         ("scaler", StandardScaler()),
         ("model", KNeighborsRegressor(
-            n_neighbors=5,
+            n_neighbors=10,
             weights="distance"
         )),
     ])

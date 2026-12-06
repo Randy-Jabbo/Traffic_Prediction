@@ -1,0 +1,9 @@
+{
+  "model": "knn",
+  "total_usable_observations": 104819,
+  "training_observations": 83855,
+  "testing_observations": 20964,
+  "mae": 12.420186491364387,
+  "rmse": 18.93991940677711,
+  "r2": 0.9561550130077155
+}
